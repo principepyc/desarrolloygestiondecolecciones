@@ -1,0 +1,10 @@
+# Bloqueo estricto de seguridad: nunca subir planillas ni imágenes originales
+*.json
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.doc
+img/
+generador/
